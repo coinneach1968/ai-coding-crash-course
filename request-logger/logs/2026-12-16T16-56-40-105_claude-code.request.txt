@@ -1,0 +1,1 @@
+{"model":"claude-opus-5-5","max_tokens":1,"messages":[{"role":"user","content":"quota"}],"metadata":{"user_id":"{\"device_id\":\"487564f7e804a66ecd09005ef909572943e7421d126dbf58bd141211840827eb\",\"account_uuid\":\"a2000f2b-975e-4554-b495-b938d5a1df55\",\"session_id\":\"36a3e000-f3cd-4bf2-b9b6-2be5ffa44cf5\"}"}}
