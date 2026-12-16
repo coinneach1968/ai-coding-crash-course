@@ -17,3 +17,18 @@
 # JetBrains
 /.idea/
 
+# VS Code
+.vscode/
+
+# request-logger captured logs (may contain your own code/prompts)
+/request-logger/logs/*
+!/request-logger/logs/.gitkeep
+
+# request-logger node modules
+/request-logger/node_modules/
+
+# request-logger remembers which agent you chose
+/request-logger/.agent-choice.json
+
+# request-logger e2e harness: pinned agent installs
+/request-logger/e2e/.tools/
