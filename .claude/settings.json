@@ -1,0 +1,5 @@
+{
+    "disableClaudeAiConnectors": true,
+    "disableWorkflows": true,
+    "disableBundledSkills": true
+}
